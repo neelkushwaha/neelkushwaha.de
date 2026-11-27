@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neel Kushwaha – Projekt- & Produktmanagement</title>
+  <meta name="description" content="PMP-zertifizierter Projektmanager für IT/Software und Maschinenbau/Automotive.">
+  <meta name="theme-color" content="#fafaf7">
+  <meta property="og:title" content="Neel Kushwaha – Projekt- & Produktmanagement">
+  <meta property="og:description" content="PMP-zertifizierter Projektmanager für IT/Software und Maschinenbau/Automotive.">
+  <meta property="og:image" content="assets/neel.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2316161a'/><text x='50%' y='56%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23fafaf7'>NK</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Zum Inhalt springen</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="Neel Kushwaha – Start">
+        <span class="brand__mono">NK</span>
+        <span class="brand__name">Neel Kushwaha</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav__links">
+          <li><a href="#work" data-i18n="nav.work">Projekte</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Erfahrung</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Kompetenzen</a></li>
+          <li><a href="#about" data-i18n="nav.about">Über mich</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="lang" id="langToggle" type="button" aria-label="Sprache wechseln / Switch language">
+          <span data-lang="de">DE</span><span aria-hidden="true">/</span><span data-lang="en">EN</span>
+        </button>
+        <a class="btn btn--small" href="#contact" data-i18n="nav.contact">Kontakt</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap" id="top">
+      <div class="hero__text">
+        <p class="eyebrow" data-i18n="hero.eyebrow">PMP® · Projekt- & Produktmanagement</p>
+        <h1 class="hero__title" data-i18n-html="hero.title"></h1>
+        <p class="hero__lead" data-i18n="hero.lead"></p>
+        <div class="hero__cta">
+          <a class="btn" href="#work" data-i18n="hero.cta1">Projekte ansehen</a>
+          <a class="btn btn--ghost" id="cvLink" href="assets/cv.pdf" download data-i18n="hero.cta2">Lebenslauf (PDF)</a>
+        </div>
+        <dl class="meta" id="heroMeta"></dl>
+      </div>
+
+      <div class="card-scene">
+        <button class="idcard" id="idcard" type="button" aria-pressed="false" aria-label="Karte umdrehen / Flip card">
+          <div class="idcard__face idcard__front">
+            <div class="idcard__top">
+              <span class="idcard__label" data-i18n="card.label">PROFIL</span>
+              <span class="idcard__dot"></span>
+            </div>
+            <img src="assets/neel.jpg" alt="Neel Kushwaha" class="idcard__photo" width="234" height="280">
+            <div class="idcard__name">Neel Kushwaha</div>
+            <div class="idcard__role" data-i18n="card.role">Projektmanager · PMP®</div>
+            <ol class="idcard__highlights" id="cardHighlights"></ol>
+            <span class="idcard__hint" data-i18n="card.hint">Tippen zum Umdrehen ↻</span>
+          </div>
+          <div class="idcard__face idcard__back">
+            <div class="idcard__top">
+              <span class="idcard__label" data-i18n="card.back">ARBEITSWEISE</span>
+              <span class="idcard__dot"></span>
+            </div>
+            <ul class="idcard__stack" id="cardStack"></ul>
+            <span class="idcard__hint" data-i18n="card.hint">Tippen zum Umdrehen ↻</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track" id="ticker"></div>
+    </div>
+
+    <!-- 01 WORK -->
+    <section class="section wrap" id="work">
+      <header class="section__head"><span class="section__num">01</span><h2 data-i18n="sec.work">Ausgewählte Projekte</h2></header>
+      <div class="grid grid--3" id="projects"></div>
+    </section>
+
+    <!-- 02 STATS -->
+    <section class="section wrap" id="record">
+      <header class="section__head"><span class="section__num">02</span><h2 data-i18n="sec.record">In Zahlen</h2></header>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <!-- 03 EXPERIENCE -->
+    <section class="section wrap" id="experience">
+      <header class="section__head"><span class="section__num">03</span><h2 data-i18n="sec.experience">Berufserfahrung</h2></header>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- 04 EDUCATION -->
+    <section class="section wrap" id="education">
+      <header class="section__head"><span class="section__num">04</span><h2 data-i18n="sec.education">Ausbildung</h2></header>
+      <div class="grid grid--2" id="educationList"></div>
+    </section>
+
+    <!-- 05 CERTS -->
+    <section class="section wrap" id="certs">
+      <header class="section__head"><span class="section__num">05</span><h2 data-i18n="sec.certs">Zertifizierungen</h2></header>
+      <div class="grid grid--3" id="certList"></div>
+    </section>
+
+    <!-- 06 SKILLS -->
+    <section class="section wrap" id="skills">
+      <header class="section__head"><span class="section__num">06</span><h2 data-i18n="sec.skills">Kompetenzen</h2></header>
+      <div class="tabs" role="tablist" id="skillTabs"></div>
+      <div class="skills">
+        <ul class="skills__grid" id="skillGrid"></ul>
+        <aside class="skills__panel" id="skillPanel" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- 07 ABOUT -->
+    <section class="section wrap" id="about">
+      <header class="section__head"><span class="section__num">07</span><h2 data-i18n="sec.about">Über mich</h2></header>
+      <div class="about">
+        <div class="about__bio" id="aboutBio"></div>
+        <div class="about__side">
+          <h3 data-i18n="about.languages">Sprachen</h3>
+          <ul class="langlist" id="langList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact wrap" id="contact">
+      <h2 class="contact__title" data-i18n-html="contact.title"></h2>
+      <p class="contact__lead" data-i18n="contact.lead"></p>
+      <div class="contact__actions" id="contactActions"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year"></span> Neel Kushwaha</span>
+      <nav class="footer__links" id="footerLinks"></nav>
+    </div>
+  </footer>
+
+  <noscript><p class="wrap">Bitte JavaScript aktivieren, um alle Inhalte zu sehen.</p></noscript>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
